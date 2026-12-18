@@ -1,0 +1,32 @@
+app:
+  id: ""
+  name: "Station Escape：哥特车站"
+  slogan: "哥特车站非对称追逐生存：破译密码机开闸逃脱，或化身监管者三抓完胜"
+  description: "【PICO Space Program 参赛作品】《Station Escape：哥特车站》是一款 PICO Spatial 原生哥特风非对称追逐生存空间游戏。午夜的哥特车站被神秘监管者封锁，三名求生者潜入大厅、站台、火车车厢、钟楼与墓园，破译七台密码机中的五台为电闸通电、开启大门逃脱；玩家扮演监管者，手持弯刃长刀，凭借追击、冲刺、红灯透视与狂欢椅，击倒、扛起并将求生者送上狂欢椅淘汰。游戏包含完整的“破译—救援—上椅—逃脱 / 三抓完胜”闭环，配备 A* 寻路与卡滞自愈的 AI 求生者、手势与手柄双操控、注视满圈自动交互、裸手虚拟摇杆与横拖转身、空间 HUD 与 A* 罗盘导航、动态实时光照 LOD 与头部暖色补光、溅血/脚印/爆点等空间反馈，以及蒸汽朋克车站、行驶火车、巨型钟楼与七大哥特区域。基于 Kotlin + PICO Spatial SDK 开发，已在 PICO OS 6.3 真机完成多轮完整对局、性能 Trace 与零崩溃验证。"
+  tags:
+    - vibelab_server_vibe_app_tag_role_playing
+  category: game
+  icon: vibelab/icon.png
+  landscape: vibelab/landscape.jpg
+  detail_images:
+    - vibelab/detail-1.jpg
+    - vibelab/detail-2.jpg
+    - vibelab/detail-3.jpg
+    - vibelab/detail-4.jpg
+    - vibelab/detail-5.jpg
+  videos: []
+version:
+  name: "1.0.0"
+  notes: "首个 VibeLab 参赛版本：完整哥特车站七大区域、非对称追逐生存闭环、A* 寻路 AI 求生者、手势+手柄+眼动注视操控、空间 HUD/A* 罗盘、实时光照 LOD 与头部补光，真机多轮对局与性能验证零崩溃。"
+  review_notes: "空间游戏，进入后即可游玩，单局约 3-5 分钟。玩家为监管者：右手柄扳机或裸手捏合挥动弯刃，注视目标满圈自动攻击/踩碎木板/牵起倒地求生者；左摇杆或左手捏合拖动移动，右摇杆或左手横拖到外侧转身；靠近倒地求生者自动扛起，送至狂欢椅并注视锁定即可上椅，淘汰三名求生者触发“三抓完胜”；AI 求生者会自动破译五台密码机并开启南门/西门逃脱，触发“求生者破门逃脱”。无需联网、无账号、无内购。"
+build:
+  repo_url: https://github.com/youcanneverhacktendoyo-stack/StationEscape
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Trae
+  ai_model: Trae-Agent
+  features:
+    - hand_tracking
+    - eye_tracking
+    - controller_support
+  teammates: []
